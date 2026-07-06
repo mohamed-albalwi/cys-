@@ -1,0 +1,37 @@
+# ===== تقارير الفحص المعبّأة والمخرجات الحساسة =====
+# لا ترفع أي تقرير يحتوي بيانات فعلية عن مواقع الشركة
+
+# تقارير HTML المولّدة من الأداة
+report.html
+*_report.html
+*-report.html
+
+# تقارير Word المعبّأة (يُستثنى القالب الفاضي)
+*_filled.docx
+*-filled.docx
+*_report_*.docx
+تقرير_*.docx
+
+# ملفات PDF المصدّرة
+*.pdf
+
+# مخرجات أدوات الفحص (sqlmap, ZAP, ...)
+output/
+results/
+scans/
+*.log
+*.csv
+*.json
+
+# أي ملف يحتوي أسرار أو توكنات
+*.env
+.env
+secrets*
+*token*
+*credential*
+
+# ملفات النظام المؤقتة
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
